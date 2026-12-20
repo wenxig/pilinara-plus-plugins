@@ -1,0 +1,11 @@
+{
+  "device-ios": {
+    "sha": "a9cccf8ea62d9cda7b9605d19d9de2141d4aaab0",
+    "base": "53e5ecf38c8775af21c62c2932d07f88bad1a3b2",
+    "path": "packages/device_info_plus/device_info_plus",
+    "repo": "wenxig/pilinara-plus-plugins",
+    "upstream": "fluttercommunity/plus_plugins",
+    "track": "device_info_plus-v",
+    "package": "device_info_plus"
+  }
+}
